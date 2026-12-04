@@ -1,0 +1,8 @@
+print("{:=^50}\n{:^50}\n{:=^50}\n".format(""," ANÁLISE DE NOME ",""))
+name=str(input("Digite o seu nome completo: "))
+firstName=name.split(" ")
+print("{:.^50}".format(""))
+print("Seu nome com todas as letras maiúsculas: {}".format(name.upper()))
+print("Seu nome com todas as letras minúsculas: {}".format(name.lower()))
+print("Seu nome tem {} letras".format(len(name.split())))
+print("Seu primeiro nome tem {} letras".format(len(firstName[0])))
